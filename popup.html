@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>CSV Auto Fill</title>
+  </head>
+  <body>
+    <h3>CSV → Form</h3>
+
+    <label>Chọn CSV:
+      <input id="csvFile" type="file" accept=".csv" />
+    </label>
+
+    <div style="margin-top:10px;">
+      <button id="fill">Fill</button>
+    </div>
+
+    <script src="vendor/papaparse.min.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

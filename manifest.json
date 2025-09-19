@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Rakuten Auto Fill",
+  "version": "1.0.0",
+  "description": "Fill Rakuten register forms using CSV or PDF file data.",
+  "action": { "default_popup": "popup.html", "default_title": "CSV Auto Fill" },
+  "permissions": ["storage", "scripting", "activeTab"],
+  "host_permissions": ["*://*/*"],
+  "icons": { "128": "icons/128.png" },
+
+  "content_scripts": [
+  {
+    "matches": ["*://*/*"],
+    "js": ["contentScript.js"],
+    "run_at": "document_idle"
+  }
+]
+}
